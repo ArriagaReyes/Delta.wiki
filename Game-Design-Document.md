@@ -15,6 +15,10 @@ The game design document, detailing how the game will be structured, navigated, 
 
 - The 2.5D game space
 
+#### Setting
+
+- Very urban, run down, sort of deserted, unkempt. Roads and buildings are in disrepair. Similar to Akira's Tokyo... Vehicles exist as public transportation to transport people to and from work, to transport mined materials, and for law enforcement. Tentatively, these vehicles use magnetic fields to move (they slightly levitate off the ground because of this). 
+
 ## Story
 
 - The story and characters of the game
@@ -27,7 +31,7 @@ The game design document, detailing how the game will be structured, navigated, 
 
 #### Moon Colonies
 
-- The colonies on the Moon are encapsulated in giant domes, which maintain the atmosphere, temperature, and air needed to sustain life. There are five domes total, laid out in quadrants, with one dome populating the centerpiece of the other four. The domes are counted from 0 - 5. Each dome is similar, containing a city in crumbling and decaying state. Each dome also contains housing, workplaces, businesses, etc... The central dome houses The Company offices, as well as housing for its high ranking employees. This dome is much better off than the other four.
+- The colonies on the Moon are encapsulated in giant domes, which maintain the atmosphere, temperature, and air needed to sustain life. There are (tentatively) 5 domes. One megadome resides in the center of the other four, and resembles the Tokyo found in Akira. Hugely urban and futuristic, but also in massive disrepair outside of the inner circle, which houses the main administrative building of The Company. The other four domes circle this one, and each house a small city in and of themselves. Each of these smaller domes also contain a different branch of The Company, such as medical, arms manufacturing, mining, energy, etc...
 
 ### Characters
 
