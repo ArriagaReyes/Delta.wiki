@@ -17,7 +17,8 @@ The game design document, detailing how the game will be structured, navigated, 
 
 #### Setting
 
-- Very urban, run down, sort of deserted, unkempt. Roads and buildings are in disrepair. Similar to Akira's Tokyo... Vehicles exist as public transportation to transport people to and from work, to transport mined materials, and for law enforcement. Tentatively, these vehicles use magnetic fields to move (they slightly levitate off the ground because of this). 
+- Very urban, run down, sort of deserted, unkempt. Roads and buildings are in disrepair. Similar to Akira's Tokyo... Vehicles exist as public transportation to transport people to and from work, to transport mined materials, and for law enforcement. Tentatively, these vehicles use magnetic fields to move (they slightly levitate off the ground because of this).
+- The most commonplace food supplied to inhabitants is in the form of dehydrated and flash frozen ration bars. These can be heated up to become a super appetizing and totally drool worthy... ration bar. Yeah that's right, it doesn't magically turn into something tasty. It stays a disgustingly tasteless bar of <i>just</i> enough nutrients to keep people going.
 
 ## Story
 
