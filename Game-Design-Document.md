@@ -49,6 +49,10 @@ The game design document, detailing how the game will be structured, navigated, 
 
 - That tactility/responsiveness we aim to achieve
 
+#### Rage Meter
+
+- This game will feature a rage system, portrayed both through constant audio of Delta's heartbeat, increasing with rage, and a pulsating red border around the screen which starts off as not-present, and gets larger and less transparent as it increases. The rage meter increases every time the player is spotted by an enemy or performs an action incorrectly. As it increases, it becomes harder to act stealthy and to perform these actions, but makes it easier for the player to brute force their way through areas, killing enemies rather than stealthing past them. This adds challenge and risk to seeking a solely pacifist route, but also makes the player more intent on gameplay, so as to ensure they do not mess up.
+
 ## Combat
 
 - Contains both combat, and the stealth actions that can be taken to avoid combat
