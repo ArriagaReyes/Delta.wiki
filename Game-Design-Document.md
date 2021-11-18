@@ -15,6 +15,10 @@ The game design document, detailing how the game will be structured, navigated, 
 
 - The 2.5D game space
 
+#### Environment
+
+- The game takes place on a 2D plane, as a sidescroller. It offers verticality; movement on both the x and y axes. However the player is also able to traverse perpendicular to the current plane, down aisles, hallways, alleys, and the like. The camera changes as you move from one plane to another so that the player is always seen from the side in a 2D environment. When turning corners, the camera swivels to emulate the same effect you would get if you were walking along a facet of a cube, and as you approach the edge of said facet, the cube rotates and you continue walking over the edge and onto the next facet.
+
 #### Setting
 
 - Very urban, run down, sort of deserted, unkempt. Roads and buildings are in disrepair. Similar to Akira's Tokyo... Vehicles exist as public transportation to transport people to and from work, to transport mined materials, and for law enforcement. Tentatively, these vehicles use magnetic fields to move (they slightly levitate off the ground because of this).
